@@ -1,0 +1,6 @@
+{
+  "name": "TNT Forge — Minecraft Large TNT Command Generator",
+  "description": "Generate chunked /fill commands, scaled TNT block statues, sphere slices, and mega-explosion summon commands for Minecraft Java and Bedrock editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
